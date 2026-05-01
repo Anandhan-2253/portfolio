@@ -136,25 +136,29 @@ const initScrollReveal = () => {
         return;
     }
 
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion) return;
+
     gsap.registerPlugin(ScrollTrigger);
 
-    // Section reveals - animate all sections
+    // Section reveals with alternating slide directions
     const revealElements = document.querySelectorAll('section');
     revealElements.forEach((section, index) => {
-        // Skip hero section (has its own animation)
         if (section.id === 'hero') return;
-        
+        const fromX = index % 2 === 0 ? -50 : 50;
+
         gsap.fromTo(
             section,
-            { opacity: 0, y: 40 },
+            { opacity: 0, y: 35, x: fromX },
             {
                 opacity: 1,
                 y: 0,
-                duration: 0.8,
+                x: 0,
+                duration: 0.9,
+                ease: 'power3.out',
                 scrollTrigger: {
                     trigger: section,
-                    start: 'top 75%',
-                    end: 'top 50%',
+                    start: 'top 78%',
                     scrub: false,
                     markers: false,
                 },
@@ -162,24 +166,26 @@ const initScrollReveal = () => {
         );
     });
 
-    // Project cards - staggered
+    // Project cards - premium staggered slide reveal
     const projectCards = document.querySelectorAll('.project-card');
     if (projectCards.length > 0) {
-        gsap.fromTo(
-            projectCards,
-            { opacity: 0, y: 30 },
-            {
-                opacity: 1,
-                y: 0,
-                duration: 0.6,
-                stagger: 0.1,
-                scrollTrigger: {
-                    trigger: '.projects-grid',
-                    start: 'top 70%',
-                    markers: false,
-                },
-            }
-        );
+        projectCards.forEach((card, index) => {
+            gsap.fromTo(
+                card,
+                { opacity: 0, y: 40, x: index % 2 === 0 ? -24 : 24 },
+                {
+                    opacity: 1,
+                    y: 0,
+                    x: 0,
+                    duration: 0.7,
+                    ease: 'power2.out',
+                    scrollTrigger: {
+                        trigger: card,
+                        start: 'top 82%',
+                    },
+                }
+            );
+        });
     }
 
     // Skills cards
@@ -195,7 +201,7 @@ const initScrollReveal = () => {
                 stagger: 0.08,
                 scrollTrigger: {
                     trigger: '.skills-grid',
-                    start: 'top 75%',
+                    start: 'top 80%',
                     markers: false,
                 },
             }
@@ -215,8 +221,27 @@ const initScrollReveal = () => {
                 stagger: 0.08,
                 scrollTrigger: {
                     trigger: '.credentials-grid',
-                    start: 'top 75%',
+                    start: 'top 80%',
                     markers: false,
+                },
+            }
+        );
+    }
+
+    const intelItems = document.querySelectorAll('.intel-item');
+    if (intelItems.length > 0) {
+        gsap.fromTo(
+            intelItems,
+            { opacity: 0, y: 20 },
+            {
+                opacity: 1,
+                y: 0,
+                duration: 0.55,
+                stagger: 0.08,
+                ease: 'power2.out',
+                scrollTrigger: {
+                    trigger: '.intel-grid',
+                    start: 'top 88%',
                 },
             }
         );
@@ -224,6 +249,28 @@ const initScrollReveal = () => {
 
     // Refresh ScrollTrigger to recalculate all positions
     ScrollTrigger.refresh();
+};
+
+// =========================================
+// Header Interaction Enhancements
+// =========================================
+
+const initHeaderEffects = () => {
+    const header = document.querySelector('.header');
+    if (!header) return;
+
+    const onScroll = () => {
+        if (window.scrollY > 24) {
+            header.style.background = 'rgba(15, 20, 25, 0.78)';
+            header.style.boxShadow = '0 12px 30px rgba(2, 6, 23, 0.35)';
+        } else {
+            header.style.background = 'rgba(15, 20, 25, 0.32)';
+            header.style.boxShadow = 'none';
+        }
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
 };
 
 // =========================================
@@ -306,6 +353,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // Initialize active navigation highlighting
     initActiveNav();
 
+    // Premium header interactions
+    initHeaderEffects();
+
     // Hero section animations
     if (typeof gsap !== 'undefined') {
         const heroElements = document.querySelectorAll(
@@ -332,7 +382,7 @@ window.addEventListener('load', () => {
     if (document.documentElement.style.scrollBehavior === '') {
         document.documentElement.style.scrollBehavior = 'smooth';
     }
-    
+
     // Refresh ScrollTrigger after all images and content load
     if (typeof ScrollTrigger !== 'undefined') {
         setTimeout(() => {
