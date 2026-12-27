@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anandhanarayan | Junior Developer & Cybersecurity Specialist</title>
+    <meta name="description"
+        content="Security-focused Software Engineer specializing in cybersecurity analysis, risk assessment, and full-stack development.">
+
+    <!-- Security Headers (OWASP) -->
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg?v=3">
+
+    <link rel="preload" href="fonts/CabinetGrotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/GeneralSans-400.woff2" as="font" type="font/woff2" crossorigin>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Dependencies -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <!-- Animated Background Canvas -->
+    <div id="canvas-container"></div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#hero" class="logo" aria-label="AN home">AN<span class="logo-slash">/</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#findings" class="nav-link">Findings</a></li>
+                    <li><a href="#credentials" class="nav-link">Credentials</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="hero-subtitle">HI, I'M</p>
+                    <h1 class="hero-title">Anandhanarayan</h1>
+                    <p class="hero-tagline">Junior Developer &amp; Cybersecurity Specialist</p>
+                    <p class="hero-description">
+                        I build secure, scalable systems and elegant digital experiences.
+                        Specializing in development and enterprise security.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M12 5v14M19 12l-7 7-7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About</h2>
+                </div>
+                <div class="about-content">
+                    <p>
+                        I'm a Software Engineer and Cybersecurity Specialist with a dual focus on building elegant,
+                        scalable systems and ensuring they're secure by design. Over the course of my career, I've
+                        developed
+                        a strong foundation in full-stack development, and penetration testing.
+                    </p>
+                    <p>
+                        My approach combines rigorous security practices with modern development methodologies.
+                        I believe that robust systems require both technical excellence and a security-first mindset.
+                        Whether architecting backend services, developing interactive front-ends, or auditing
+                        infrastructure,
+                        I bring attention to detail, problem-solving rigor, and a commitment to production-ready code.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Skills &amp; Expertise</h2>
+                </div>
+                <div class="skills-grid">
+                    <!-- Programming Languages -->
+                    <div class="skill-category">
+                        <h3>Languages</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag"><i class="devicon-python-plain colored" aria-hidden="true"></i> Python</span>
+                            <span class="skill-tag"><i class="devicon-c-plain colored" aria-hidden="true"></i> C Programming</span>
+                            <span class="skill-tag"><i class="devicon-php-plain colored" aria-hidden="true"></i> PHP</span>
+                            <span class="skill-tag"><i class="devicon-javascript-plain colored" aria-hidden="true"></i> JavaScript</span>
+                            <span class="skill-tag"><i class="devicon-typescript-plain colored" aria-hidden="true"></i> TypeScript</span>
+                            <span class="skill-tag"><i class="devicon-java-plain colored" aria-hidden="true"></i> Java</span>
+                        </div>
+                    </div>
+
+                    <!-- Web Development -->
+                    <div class="skill-category">
+                        <h3>Web Development</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag"><i class="devicon-html5-plain colored" aria-hidden="true"></i> HTML5</span>
+                            <span class="skill-tag"><i class="devicon-css3-plain colored" aria-hidden="true"></i> CSS3</span>
+                            <span class="skill-tag"><i class="devicon-javascript-plain colored" aria-hidden="true"></i> JavaScript</span>
+                            <span class="skill-tag"><i class="devicon-react-original colored" aria-hidden="true"></i> React</span>
+                            <span class="skill-tag"><i class="devicon-nodejs-plain colored" aria-hidden="true"></i> Node.js</span>
+                            <span class="skill-tag"><i class="devicon-express-original colored" aria-hidden="true"></i> Express</span>
+                            <span class="skill-tag"><i class="devicon-mysql-plain colored" aria-hidden="true"></i> MySQL</span>
+                            <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">⌘</span> Backend Dev</span>
+                            <span class="skill-tag"><i class="devicon-postgresql-plain colored" aria-hidden="true"></i> PostgreSQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Data Science & AI -->
+                    <div class="skill-category">
+                        <h3>Data Science &amp; ML</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">◈</span> Machine Learning</span>
+                            <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">⟁</span> Deep Learning</span>
+                            <span class="skill-tag"><i class="devicon-tensorflow-original colored" aria-hidden="true"></i> TensorFlow</span>
+                            <span class="skill-tag"><i class="devicon-scikitlearn-plain colored" aria-hidden="true"></i> scikit-learn</span>
+                            <span class="skill-tag"><i class="devicon-pandas-original colored" aria-hidden="true"></i> Pandas</span>
+                        </div>
+                    </div>
+
+                    <!-- Cybersecurity -->
+                    <div class="skill-category">
+                        <h3>Cybersecurity</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">⌁</span> Ethical Hacking</span>
+                            <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">⌕</span> Vuln Analysis</span>
+                            <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">⛨</span> Pen Testing</span>
+                            <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">◉</span> Security Analysis</span>
+                            <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">⬡</span> OWASP</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Tech -->
+                    <div class="skill-category">
+                        <h3>Tools &amp; Platforms</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag"><i class="devicon-vscode-plain colored" aria-hidden="true"></i> VS Code</span>
+                            <span class="skill-tag"><i class="devicon-git-plain colored" aria-hidden="true"></i> Git</span>
+                            <span class="skill-tag"><i class="devicon-docker-plain colored" aria-hidden="true"></i> Docker</span>
+                            <span class="skill-tag"><i class="devicon-postman-plain colored" aria-hidden="true"></i> Postman</span>
+                            <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">◉</span> Burp Suite</span>
+                            <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">⌬</span> Metasploit</span>
+                            <span class="skill-tag"><i class="devicon-redis-plain colored" aria-hidden="true"></i> Redis</span>
+                            <span class="skill-tag"><i class="devicon-amazonwebservices-plain colored" aria-hidden="true"></i> AWS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology marquee: repeats the skills listed above -->
+        <div class="skills-marquee" aria-label="Technology skills ticker">
+            <div class="marquee-track">
+                <div class="marquee-group">
+                    <span><i class="devicon-python-plain colored" aria-hidden="true"></i> Python</span>
+                    <span><i class="devicon-javascript-plain colored" aria-hidden="true"></i> JavaScript</span>
+                    <span><i class="devicon-react-original colored" aria-hidden="true"></i> React</span>
+                    <span><i class="devicon-nodejs-plain colored" aria-hidden="true"></i> Node.js</span>
+                    <span><i class="devicon-php-plain colored" aria-hidden="true"></i> PHP</span>
+                    <span><i class="devicon-docker-plain colored" aria-hidden="true"></i> Docker</span>
+                    <span><i class="devicon-git-plain colored" aria-hidden="true"></i> Git</span>
+                    <span><i class="devicon-amazonwebservices-plain colored" aria-hidden="true"></i> AWS</span>
+                    <span><b aria-hidden="true">⌁</b> Ethical Hacking</span>
+                    <span><b aria-hidden="true">⛨</b> Pen Testing</span>
+                    <span><i class="devicon-tensorflow-original colored" aria-hidden="true"></i> TensorFlow</span>
+                    <span><i class="devicon-postgresql-plain colored" aria-hidden="true"></i> PostgreSQL</span>
+                </div>
+                <div class="marquee-group" aria-hidden="true">
+                    <span><i class="devicon-python-plain colored"></i> Python</span>
+                    <span><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                    <span><i class="devicon-react-original colored"></i> React</span>
+                    <span><i class="devicon-nodejs-plain colored"></i> Node.js</span>
+                    <span><i class="devicon-php-plain colored"></i> PHP</span>
+                    <span><i class="devicon-docker-plain colored"></i> Docker</span>
+                    <span><i class="devicon-git-plain colored"></i> Git</span>
+                    <span><i class="devicon-amazonwebservices-plain colored"></i> AWS</span>
+                    <span><b>⌁</b> Ethical Hacking</span>
+                    <span><b>⛨</b> Pen Testing</span>
+                    <span><i class="devicon-tensorflow-original colored"></i> TensorFlow</span>
+                    <span><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Selected Projects</h2>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-image" style="background-image: url('img/axzio.png');"></div>
+                        <div class="project-content">
+                            <h3 class="project-title">AxioWatch</h3>
+                            <p class="project-desc">
+                                A web-based safety alert system designed to empower users in distress by enabling them
+                                to
+                                instantly report threats and share their real-time location with concerned authorities
+                                or trusted contacts.
+                            </p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                            </div>
+                            <a href="https://github.com/Anandhan-2253/Axiowatch" target="_blank"
+                                rel="noopener noreferrer" class="project-link">
+                                View on GitHub →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-image" style="background-image: url('img/ar.png');"></div>
+                        <div class="project-content">
+                            <h3 class="project-title">EduView AR</h3>
+                            <p class="project-desc">
+                                An innovative augmented reality application that visualizes complex mathematical
+                                equations
+                                in real-time using immersive 3D models.
+                            </p>
+                            <div class="project-tech">
+                                <span>Java</span>
+                                <span>ARCore</span>
+                                <span>Sceneform SDK</span>
+                                <span>ML Kit</span>
+                                <span>Android Studio</span>
+                            </div>
+                            <a href="https://github.com/Anandhan-2253/Eduview-AR" target="_blank"
+                                rel="noopener noreferrer" class="project-link">
+                                View on GitHub →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-image" style="background-image: url('img/parkinson.jpg');"></div>
+                        <div class="project-content">
+                            <h3 class="project-title">ParkScan</h3>
+                            <p class="project-desc">
+                                A machine learning system for detecting Parkinson's disease using EMG and FSR sensor
+                                data.
+                                Combines CNN and LSTM layers to analyze muscle activity patterns.
+                            </p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>TensorFlow</span>
+                                <span>scikit-learn</span>
+                                <span>Pandas</span>
+                                <span>Matplotlib</span>
+                            </div>
+                            <a href="https://github.com/Anandhan-2253/ParkScan" target="_blank"
+                                rel="noopener noreferrer" class="project-link">
+                                View on GitHub →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card">
+                        <div class="project-image" style="background-image: url('img/ao.png');"></div>
+                        <div class="project-content">
+                            <h3 class="project-title">Auto-OSINT</h3>
+                            <p class="project-desc">
+                                Automated Open-Source Intelligence gathering tool built with Python.
+                                Investigate IPs, emails, and usernames with integrated APIs and visual graphs.
+                            </p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>APIs</span>
+                                <span>Data Visualization</span>
+                            </div>
+                            <a href="https://github.com/Anandhan-2253/Auto-OSINT" target="_blank"
+                                rel="noopener noreferrer" class="project-link">
+                                View on GitHub →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 5 -->
+                    <article class="project-card">
+                        <div class="project-image" style="background-image: url('img/ks.png');"></div>
+                        <div class="project-content">
+                            <h3 class="project-title">Keylogger</h3>
+                            <p class="project-desc">
+                                A Python-based educational tool designed to showcase how keyloggers operate and raise
+                                awareness
+                                about cybersecurity threats by capturing and transmitting keystrokes via Telegram.
+                            </p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Security</span>
+                                <span>Telegram API</span>
+                            </div>
+                            <a href="https://github.com/Anandhan-2253/keylogger" target="_blank"
+                                rel="noopener noreferrer" class="project-link">
+                                View on GitHub →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 6 -->
+                    <article class="project-card">
+                        <div class="project-image" style="background-image: url('img/cms.png');"></div>
+                        <div class="project-content">
+                            <h3 class="project-title">Cloud Misconfiguration Scanner</h3>
+                            <p class="project-desc">
+                                A Python-based cybersecurity tool designed to identify, analyze, and prioritize cloud
+                                security
+                                misconfigurations across IAM, Storage, and Network components.
+                            </p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>AWS</span>
+                                <span>Security Analysis</span>
+                            </div>
+                            <a href="https://github.com/Anandhan-2253/Cloud-Misconfiguration-Scanner" target="_blank"
+                                rel="noopener noreferrer" class="project-link">
+                                View on GitHub →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 7 -->
+                    <article class="project-card">
+                        <div class="project-image" style="background-image: url('img/aegis.png');"></div>
+                        <div class="project-content">
+                            <h3 class="project-title">AEGIS-X</h3>
+                            <p class="project-desc">
+                                An AI-augmented Security Operations Center platform that mirrors modern SIEM/SOAR
+                                workflows.
+                                Features malware analysis, threat intelligence classification, and role-based access
+                                control.
+                            </p>
+                            <div class="project-tech">
+                                <span>AIR-LLM</span>
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>TypeScript</span>
+                                <span>PostgreSQL</span>
+                                <span>React</span>
+                                <span>Docker</span>
+                            </div>
+                            <a href="https://github.com/Anandhan-2253/AEGIS-X" target="_blank" rel="noopener noreferrer"
+                                class="project-link">
+                                View on GitHub →
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Findings / Writeups Section -->
+        <section id="findings" class="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Security Findings & Writeups</h2>
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- Finding 1 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="img/idor.jpg" alt="IDOR Vulnerability">
+                        </div>
+
+                        <div class="project-content">
+                            <h3 class="project-title">🔐 IDOR: Phone Number → Email Leak</h3>
+
+                            <p class="project-desc">
+                                Discovered an IDOR vulnerability where user email addresses were exposed via phone
+                                number lookup API without authentication.
+                                Demonstrates broken access control and PII exposure risk.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>API Security</span>
+                                <span>IDOR</span>
+                                <span>OWASP A01</span>
+                            </div>
+
+                            <a href="https://medium.com/@anandhanaryan/idor-the-phone-number-that-speaks-everyones-secrets-a6f97f381cd0"
+                                target="_blank" class="project-link">
+                                Read on Medium →
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Credentials Section -->
+        <section id="credentials" class="credentials">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Credentials</h2>
+                </div>
+
+                <!-- Certifications -->
+                <div class="credentials-subsection">
+                    <h3>Certifications</h3>
+                    <div class="credentials-grid">
+                        <div class="credential-card" role="button" tabindex="0" data-img="img/ccb.png">
+                            <h4>Cloud Computing Basics</h4>
+                            <p class="credential-issuer">LearnQuest - Coursera</p>
+                            <p class="credential-date">Issued: 2022</p>
+                        </div>
+                        <div class="credential-card" role="button" tabindex="0"
+                            data-img="img/intro-to-cybersecurity.png">
+                            <h4>Intro to Cybersecurity</h4>
+                            <p class="credential-issuer">Cisco Networking Academy</p>
+                            <p class="credential-date">Issued: 2023</p>
+                        </div>
+                        <div class="credential-card" role="button" tabindex="0"
+                            data-img="img/laptop-chip-level-repair.jpg">
+                            <h4>Laptop Chip Level Repair</h4>
+                            <p class="credential-issuer">Nextstep Technologies</p>
+                            <p class="credential-date">Issued: 2024</p>
+                        </div>
+                        <div class="credential-card" role="button" tabindex="0" data-img="img/cpt.jpg">
+                            <h4>Certified Penetration Tester v3</h4>
+                            <p class="credential-issuer">RedTeam Hacker Academy</p>
+                            <p class="credential-date">Issued: 2025</p>
+                        </div>
+                        <div class="credential-card" role="button" tabindex="0" data-img="img/eh.png">
+                            <h4>Ethical Hacker</h4>
+                            <p class="credential-issuer">Cisco Networking Academy</p>
+                            <p class="credential-date">Issued: 2025</p>
+                        </div>
+                        <div class="credential-card" role="button" tabindex="0" data-img="img/Deloitte.jpg">
+                            <h4>Deloitte Forage Internship</h4>
+                            <p class="credential-issuer">Forage</p>
+                            <p class="credential-date">Issued: 2026</p>
+                        </div>
+                        <div class="credential-card" role="button" tabindex="0"
+                            data-img="img/Foundation_of_CyberSec.png">
+                            <h4>Foundation of Cybersecurity</h4>
+                            <p class="credential-issuer">Google</p>
+                            <p class="credential-date">Issued: 2026</p>
+                        </div>
+                        <div class="credential-card" role="button" tabindex="0" data-img="img/CEH-cert.png">
+                            <h4>Certified Ethical Hacker</h4>
+                            <p class="credential-issuer">EC-Council</p>
+                            <p class="credential-date">Issued: 2026</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Workshops -->
+                <div class="credentials-subsection">
+                    <h3>Workshops &amp; Training</h3>
+                    <div class="credentials-grid">
+                        <div class="credential-card" role="button" tabindex="0"
+                            data-img="img/ethical-hacking-workshop.jpg">
+                            <h4>Ethical Hacking Workshop</h4>
+                            <p class="credential-issuer">Mar Thoma College of Science &amp; Technology</p>
+                            <p class="credential-date">2025</p>
+                        </div>
+                        <div class="credential-card" role="button" tabindex="0"
+                            data-img="img/sree-ayyappa-college-workshop.jpg">
+                            <h4>Ethical Hacking Workshop</h4>
+                            <p class="credential-issuer">Sree Ayyappa College</p>
+                            <p class="credential-date">2026</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-intro">
+                        <p class="contact-subtitle">Let's Work Together</p>
+                        <h2>Get In Touch</h2>
+                        <p class="contact-description">
+                            I'm always interested in hearing about new projects and opportunities.
+                            Feel free to reach out if you'd like to collaborate.
+                        </p>
+                        <a href="mailto:anandhanaryan@gmail.com" class="email-link">
+                            anandhanaryan@gmail.com
+                        </a>
+                    </div>
+
+                    <nav class="social-links" aria-label="Social profiles">
+                        <a href="https://github.com/Anandhan-2253" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                            <span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.08 3.7 1.57.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.02.75 2.06v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg></span>
+                            <span class="social-name">GitHub</span><span class="social-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/anandhanarayan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                            <span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.2 3.4a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.3 9.5h3.8v11.2H3.3V9.5Zm6.1 0H13v1.5h.05c.5-.9 1.7-1.9 3.5-1.9 3.8 0 4.5 2.5 4.5 5.7v5.9h-3.8v-5.2c0-1.2 0-2.8-1.8-2.8s-2.1 1.3-2.1 2.7v5.3H9.4V9.5Z"/></svg></span>
+                            <span class="social-name">LinkedIn</span><span class="social-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a href="https://medium.com/@anandhanaryan" target="_blank" rel="noopener noreferrer" aria-label="Medium profile">
+                            <span class="social-icon medium-mark" aria-hidden="true">M</span>
+                            <span class="social-name">Medium</span><span class="social-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a href="https://x.com/_iam_anandhan_" target="_blank" rel="noopener noreferrer" aria-label="X profile">
+                            <span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.8 5.7 22H2.5l7.3-8.4L1.9 2h6.5l4.5 6.7L18.9 2Zm-1.1 18h1.7L7.4 3.9H5.6L17.8 20Z"/></svg></span>
+                            <span class="social-name">X / Twitter</span><span class="social-arrow" aria-hidden="true">↗</span>
+                        </a>
+                    </nav>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Designed &amp; built by Anandhanarayan</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
