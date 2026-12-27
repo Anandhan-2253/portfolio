@@ -16,10 +16,18 @@
 
     <link rel="icon" type="image/svg+xml" href="img/favicon.svg?v=3">
 
+
     <link rel="preload" href="fonts/CabinetGrotesk-700.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/GeneralSans-400.woff2" as="font" type="font/woff2" crossorigin>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <!-- Professional Fonts: Inter (Body), JetBrains Mono (Code) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
     <link rel="stylesheet" href="styles.css">
 
     <!-- Dependencies -->
@@ -36,6 +44,8 @@
     <header class="header">
         <div class="container header-content">
             <a href="#hero" class="logo" aria-label="AN home">AN<span class="logo-slash">/</span></a>
+
+            <a href="#hero" class="logo">AN/</a>
             <nav class="nav">
                 <ul class="nav-list">
                     <li><a href="#about" class="nav-link">About</a></li>
@@ -53,6 +63,11 @@
                 <span></span>
             </button>
 
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
         </div>
     </header>
 
@@ -122,6 +137,12 @@
                             <span class="skill-tag"><i class="devicon-javascript-plain colored" aria-hidden="true"></i> JavaScript</span>
                             <span class="skill-tag"><i class="devicon-typescript-plain colored" aria-hidden="true"></i> TypeScript</span>
                             <span class="skill-tag"><i class="devicon-java-plain colored" aria-hidden="true"></i> Java</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">C Programming</span>
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">Java</span>
                         </div>
                     </div>
 
@@ -129,6 +150,7 @@
                     <div class="skill-category">
                         <h3>Web Development</h3>
                         <div class="skills-list">
+
                             <span class="skill-tag"><i class="devicon-html5-plain colored" aria-hidden="true"></i> HTML5</span>
                             <span class="skill-tag"><i class="devicon-css3-plain colored" aria-hidden="true"></i> CSS3</span>
                             <span class="skill-tag"><i class="devicon-javascript-plain colored" aria-hidden="true"></i> JavaScript</span>
@@ -138,6 +160,15 @@
                             <span class="skill-tag"><i class="devicon-mysql-plain colored" aria-hidden="true"></i> MySQL</span>
                             <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">⌘</span> Backend Dev</span>
                             <span class="skill-tag"><i class="devicon-postgresql-plain colored" aria-hidden="true"></i> PostgreSQL</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Express</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">Backend Dev</span>
+                            <span class="skill-tag">PostgreSQL</span>
                         </div>
                     </div>
 
@@ -150,6 +181,11 @@
                             <span class="skill-tag"><i class="devicon-tensorflow-original colored" aria-hidden="true"></i> TensorFlow</span>
                             <span class="skill-tag"><i class="devicon-scikitlearn-plain colored" aria-hidden="true"></i> scikit-learn</span>
                             <span class="skill-tag"><i class="devicon-pandas-original colored" aria-hidden="true"></i> Pandas</span>
+                            <span class="skill-tag">Machine Learning</span>
+                            <span class="skill-tag">Deep Learning</span>
+                            <span class="skill-tag">TensorFlow</span>
+                            <span class="skill-tag">scikit-learn</span>
+                            <span class="skill-tag">Pandas</span>
                         </div>
                     </div>
 
@@ -162,6 +198,11 @@
                             <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">⛨</span> Pen Testing</span>
                             <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">◉</span> Security Analysis</span>
                             <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">⬡</span> OWASP</span>
+                            <span class="skill-tag">Ethical Hacking</span>
+                            <span class="skill-tag">Vuln Analysis</span>
+                            <span class="skill-tag">Pen Testing</span>
+                            <span class="skill-tag">Security Analysis</span>
+                            <span class="skill-tag">OWASP</span>
                         </div>
                     </div>
 
@@ -177,6 +218,14 @@
                             <span class="skill-tag"><span class="skill-symbol" aria-hidden="true">⌬</span> Metasploit</span>
                             <span class="skill-tag"><i class="devicon-redis-plain colored" aria-hidden="true"></i> Redis</span>
                             <span class="skill-tag"><i class="devicon-amazonwebservices-plain colored" aria-hidden="true"></i> AWS</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Postman</span>
+                            <span class="skill-tag">Burp Suite</span>
+                            <span class="skill-tag">Metasploit</span>
+                            <span class="skill-tag">Redis</span>
+                            <span class="skill-tag">AWS</span>
                         </div>
                     </div>
                 </div>
@@ -546,6 +595,25 @@
                             <span class="social-name">X / Twitter</span><span class="social-arrow" aria-hidden="true">↗</span>
                         </a>
                     </nav>
+
+                    <p class="contact-subtitle">Let's Work Together</p>
+                    <h2>Get In Touch</h2>
+                    <p class="contact-description">
+                        I'm always interested in hearing about new projects and opportunities.
+                        Feel free to reach out if you'd like to collaborate.
+                    </p>
+
+                    <a href="mailto:anandhanaryan@gmail.com" class="email-link">
+                        anandhanaryan@gmail.com
+                    </a>
+
+                    <div class="social-links">
+                        <a href="https://github.com/Anandhan-2253" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://www.linkedin.com/in/anandhanarayan" target="_blank"
+                            rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://medium.com/@anandhanaryan" target="_blank" rel="noopener noreferrer">Medium</a>
+                        <a href="https://x.com/_iam_anandhan_" target="_blank" rel="noopener noreferrer">Twitter</a>
+                    </div>
                 </div>
             </div>
         </section>
