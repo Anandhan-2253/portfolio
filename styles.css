@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-
 @font-face{font-family:Cabinet;src:url('fonts/CabinetGrotesk-700.woff2') format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:Cabinet;src:url('fonts/CabinetGrotesk-800.woff2') format('woff2');font-weight:800;font-display:swap}
 @font-face{font-family:General;src:url('fonts/GeneralSans-400.woff2') format('woff2');font-weight:400;font-display:swap}
@@ -199,7 +197,6 @@ button{font:inherit}
 .social-links a:hover .social-arrow{transform:translate(2px,-2px);color:var(--chalk)}
 @media(max-width:760px){.contact-content{grid-template-columns:1fr;gap:32px}.social-links{max-width:560px}}
 @media(max-width:420px){.social-links{grid-template-columns:1fr;gap:10px}.social-links a{min-height:60px;padding:14px 15px}.contact-intro .contact-description{margin:18px 0 22px}}
-=======
 /* =========================================
    Signature Theme: Cyber Luxe Grid
    Unique premium redesign
@@ -1017,4 +1014,3 @@ canvas {
         animation-duration: 18s;
     }
 }
->>>>>>> 4a672940882248a23320fdf76375a3388cb86c8a
