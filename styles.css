@@ -1,3 +1,4 @@
+
 @font-face{font-family:Cabinet;src:url('fonts/CabinetGrotesk-700.woff2') format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:Cabinet;src:url('fonts/CabinetGrotesk-800.woff2') format('woff2');font-weight:800;font-display:swap}
 @font-face{font-family:General;src:url('fonts/GeneralSans-400.woff2') format('woff2');font-weight:400;font-display:swap}
@@ -158,7 +159,7 @@ button{font:inherit}
   .skill-category{padding:22px 20px;min-height:0}
   .section-header h2{font-size:clamp(38px,10vw,54px)}
   .about-content{font-size:15px}
-  .hero-title{font-size:clamp(54px,15vw,78px);overflow-wrap:anywhere}
+  .hero-title{font-size:clamp(40px,13vw,78px);overflow-wrap:anywhere}
   .hero-tagline{font-size:clamp(18px,5vw,24px)}
   .hero-description{font-size:14px}
   .hero-cta{gap:9px}
@@ -173,7 +174,6 @@ button{font:inherit}
   .project-image{height:145px}
   .project-content{padding:17px}
   .skill-tag{font-size:9px;padding:6px 8px}
-  .hero-title{font-size:52px}
 }
 @media (min-width:1500px){
   .container{max-width:1500px}
@@ -197,4 +197,44 @@ button{font:inherit}
 .social-links a:hover .social-arrow{transform:translate(2px,-2px);color:var(--chalk)}
 @media(max-width:760px){.contact-content{grid-template-columns:1fr;gap:32px}.social-links{max-width:560px}}
 @media(max-width:420px){.social-links{grid-template-columns:1fr;gap:10px}.social-links a{min-height:60px;padding:14px 15px}.contact-intro .contact-description{margin:18px 0 22px}}
-/* =========================================
+
+/* Fixes: overflow, active link, certificate preview */
+main{overflow-x:clip}
+.nav-link.active{color:var(--chalk)}
+.nav-link.active:after{transform:scaleX(1)}
+.credential-card{cursor:pointer}
+.credential-card:focus-visible{outline:2px solid var(--chalk);outline-offset:3px}
+.credential-preview{margin-top:16px;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.credential-preview img{width:100%;height:auto;border-radius:6px}
+.preview-close{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:none;color:var(--chalk);font-size:22px;cursor:pointer;position:relative;z-index:2}
+
+/* Hover effects: chalk spotlight, drawn lines, inverted tags */
+.project-card{transition:translate .35s,border-color .35s}
+.project-card:hover{transform:none}
+.project-card,.skill-category,.credential-card{position:relative;isolation:isolate}
+.project-card:after,.skill-category:after,.credential-card:after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;opacity:0;transition:opacity .35s;background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(245,242,235,.09),transparent 70%)}
+.credential-card:before{content:"";position:absolute;top:0;left:18px;right:18px;height:1px;background:var(--chalk);transform:scaleX(0);transform-origin:left;transition:transform .45s}
+.credential-card:focus-visible:before{transform:scaleX(1)}
+.skill-tag,.project-tech span{transition:background .2s,color .2s,border-color .2s,translate .2s}
+.skill-tag i{filter:grayscale(1);transition:filter .2s}
+.project-link{border-bottom:0;background:linear-gradient(var(--chalk),var(--chalk)) left bottom/28px 1px no-repeat;transition:background-size .35s,letter-spacing .35s}
+.btn{background-image:linear-gradient(var(--chalk),var(--chalk));background-repeat:no-repeat;background-size:0 100%;transition:background-size .35s,color .35s}
+@media(hover:hover){
+  .project-card:hover{translate:0 -5px}
+  .project-card:hover:after,.skill-category:hover:after,.credential-card:hover:after{opacity:1}
+  .credential-card:hover:before{transform:scaleX(1)}
+  .skill-tag:hover{background:var(--chalk);color:var(--bg);border-color:var(--chalk);translate:0 -3px}
+  .skill-tag:hover i{filter:none}
+  .skill-tag:hover .skill-symbol{color:var(--bg)}
+  .project-tech span:hover{color:var(--chalk);border-color:var(--chalk)}
+  .project-link:hover{background-size:100% 1px;letter-spacing:.18em;color:var(--chalk)}
+  .btn-secondary:hover{background-color:transparent;background-size:100% 100%}
+  .btn-primary:hover{background-color:transparent;background-image:none}
+}
+/* Keep dark brand icons (Pandas, Express) visible on black */
+.skill-tag i,.marquee-group i{filter:brightness(0) invert(.75)}
+.skill-tag:hover i{filter:none}
+
+/* Hide and reveal header */
+.header{transition:translate .35s ease,background .25s,box-shadow .25s}
+.header.header-hidden:not(:focus-within){translate:0 -100%;box-shadow:none!important}

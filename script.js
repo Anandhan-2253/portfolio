@@ -179,6 +179,7 @@ const initScrollReveal = () => {
                     x: 0,
                     duration: 0.7,
                     ease: 'power2.out',
+                    clearProps: 'transform',
                     scrollTrigger: {
                         trigger: card,
                         start: 'top 82%',
@@ -439,7 +440,7 @@ function setupInlineCredentialPreview() {
             const preview = document.createElement('div');
             preview.className = 'credential-preview';
             preview.innerHTML = `
-                <span class="preview-close" aria-label="Close">&times;</span>
+                <button type="button" class="preview-close" aria-label="Close preview">&times;</button>
                 <img src="${imgSrc}" alt="Certificate Preview" />
             `;
 
@@ -467,3 +468,26 @@ if (document.readyState === 'loading') {
 } else {
     setupInlineCredentialPreview();
 }
+
+// Spotlight that follows the pointer across cards
+document.querySelectorAll('.project-card, .skill-category, .credential-card').forEach((el) => {
+    el.addEventListener('pointermove', (e) => {
+        const box = el.getBoundingClientRect();
+        el.style.setProperty('--mx', `${e.clientX - box.left}px`);
+        el.style.setProperty('--my', `${e.clientY - box.top}px`);
+    });
+});
+
+// Hide the header on scroll down, reveal it on scroll up
+(() => {
+    const header = document.querySelector('.header');
+    const nav = document.querySelector('.nav');
+    if (!header || !nav || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let lastY = window.scrollY;
+    window.addEventListener('scroll', () => {
+        const y = Math.max(window.scrollY, 0);
+        if (Math.abs(y - lastY) < 6) return; // ignore tiny jitters
+        header.classList.toggle('header-hidden', y > lastY && y > 120 && !nav.classList.contains('nav-active'));
+        lastY = y;
+    }, { passive: true });
+})();
